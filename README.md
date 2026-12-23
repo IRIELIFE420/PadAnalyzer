@@ -1,95 +1,54 @@
 # PadAnalyzer
 
-**測定を、もっと自然に。**  
-**Simple Testing. Smart Analysis.**
+**測定を、もっと自然に。**
 
-[日本語](#日本語) | [English](#english)
+Windows向けの無料コントローラー測定ソフトウェアです。コントローラーの入力をPCで観測し、測定結果を確認・保存・比較できます。
 
-![Windows](https://img.shields.io/badge/Platform-Windows-0078D4)
-![Freeware](https://img.shields.io/badge/License-Freeware-8DDCC4)
-![Status](https://img.shields.io/badge/Status-Coming%20Soon-B9A7F5)
+## ダウンロード / Download
 
----
+[最新版 / Latest release](../../releases/latest)
 
-## 日本語
+Windows x64向けのポータブル版とインストール版を選べます。実行ファイルは未署名です。配布元と同梱のSHA-256をご確認ください。
 
-PadAnalyzerは、Windows向けの無料ゲームコントローラー測定・分析ソフトウェアです。
+Choose a portable ZIP or a Windows installer from the release assets. The executables are unsigned. Verify the publisher and SHA-256 before running them.
 
-誰でも簡単にスティックカーブを測定できるツールが欲しい。
-そんな思いから開発を始めました。
+## 主な機能
 
-測定するだけでなく、結果が何を意味するのかまで、分かりやすく伝えることを目指しています。
+- 入力モニターと入力履歴、操作チェック
+- ポーリングレート測定、外周精度、更新間隔、入力分解能とステップ
+- スティックカーブ、静止時の安定性、センター復帰などの測定
+- ボタン・十字キー・トリガーの観測と専用測定
+- Insights、左右それぞれの結果、履歴と比較
+- PNG・記事用レポート・CSV・JSON・AI分析用データ
+- 日本語と英語、ライトとダーク、オフラインヘルプ
 
-### 主な機能
+## はじめ方
 
-- スティックカーブ・入力特性の測定
-- 入力更新頻度・更新間隔・ばらつきの分析
-- ボタン・トリガー・十字キーの入力確認
-- 測定結果の分析と解説
-- 測定履歴の保存・比較
-- PNG・CSV・JSONなどへの出力
-- 日本語・英語対応
+1. 正式リリースのWindows x64用ファイルをダウンロードします。
+2. ポータブル版はすべて展開して PadAnalyzer.exe を開きます。インストール版はセットアップを実行します。
+3. 入力モニターで反応を確認し、画面上部の測定を選びます。機種名の入力は任意です。
 
-### プライバシーと安全性
+ポーリングレートはPCで観測した入力変化の頻度です。物理的な入力遅延やUSBの通信頻度は直接測定しません。フリーカーブの横軸は手動操作時間の割合であり、物理的な移動距離ではありません。
 
-- 基本機能はオフラインで完結する設計
-- アカウント登録不要
-- 測定データはPC内に保存
-- 外部AIサービスの利用は任意
+測定や履歴保存にネット接続は不要です。自動送信・アカウント登録・自動更新はありません。外部AIはユーザー自身が内容を確認して使用します。
 
-正式配布版の検証結果や測定上の制約は、公式ページで案内します。
-
-### ダウンロード
-
-現在、正式公開に向けて準備中です。
-
-- インストール不要版（提供予定）
-- インストール版（提供予定）
-
-[リリースページ](https://github.com/IRIELIFE420/PadAnalyzer/releases)  
-[リリース予告記事](https://irielife420.com/entry/padanalyzer-preview?lang=ja)
-
----
+保存先は両版とも `%LOCALAPPDATA%\PadAnalyzer` です。アンインストール時に履歴・設定を削除しない設計です。バックアップはアプリを終了して行ってください。
 
 ## English
 
-PadAnalyzer is a free game controller testing and analysis application for Windows.
+**Simple Testing. Smart Analysis.**
 
-It started with a simple idea: make stick curve testing accessible to everyone.
+PadAnalyzer is a free Windows controller testing application. It brings live inputs, PC-observed polling-rate measurements, stick curves, rim and stability measurements, buttons and triggers, Insights, history, comparison and image/data exports into one offline application.
 
-PadAnalyzer aims to help you understand not only your measurements, but also what the results mean.
+Extract the portable ZIP and run PadAnalyzer.exe, or install for the current Windows user. Start with Input monitor, then choose Polling rate or Curve test. Selecting a model is optional.
 
-### Key features
+Polling rate describes changes observed by the PC. The free curve uses elapsed operation time as its horizontal axis. USB bus frequency, physical displacement and physical input latency are not directly measured. Tests, local history and built-in help do not require an account or internet connection.
 
-- Stick curve and input characteristic testing
-- Input update rate, interval and timing variation analysis
-- Button, trigger and D-pad input monitoring
-- Measurement insights and explanations
-- Measurement history and comparison
-- PNG, CSV and JSON export
-- Japanese and English language support
+Both editions use `%LOCALAPPDATA%\PadAnalyzer`. Uninstallation is designed to preserve local measurement data and preferences. Close the app before backing up or updating.
 
-### Privacy and security
+Developed by KENJIRO / IRIELIFE!-Blog.
+Publisher: https://irielife420.com/
 
-- Core features designed to work offline
-- No account required
-- Measurement data stored locally on your PC
-- Optional use of external AI services
+Third-party notices and model sources are included with the application.
 
-Validation results and measurement limitations will be documented on the official website before release.
-
-### Download
-
-The official release is currently in preparation.
-
-- No-install edition (planned)
-- Installer edition (planned)
-
-[Releases](https://github.com/IRIELIFE420/PadAnalyzer/releases)  
-[Release announcement](https://irielife420.com/entry/padanalyzer-preview?lang=en)
-
----
-
-**Developed by KENJIRO / IRIELIFE!-Blog**
-
-[Blog](https://irielife420.com/) | [X](https://x.com/IRIELIFE_420) | [YouTube](https://www.youtube.com/@IRIELIFE420)
+This repository is the official distribution location; the PadAnalyzer application source is not included.
