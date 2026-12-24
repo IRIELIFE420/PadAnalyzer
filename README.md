@@ -2,7 +2,12 @@
 
 **測定を、もっと自然に。**
 
-Windows向けの無料コントローラー測定ソフトウェアです。コントローラーの入力をPCで観測し、測定結果を確認・保存・比較できます。
+Windows向けの無料ゲームパッドテスター・コントローラー測定ソフトウェアです。コントローラーの入力をPCで観測し、測定結果を確認・保存・比較できます。
+
+## 公式サイト / Official website
+
+- [Windows版・使い方 / Windows gamepad tester](https://irielife420.com/padanalyzer)
+- [Web簡易版 / Free online gamepad tester](https://irielife420.com/padanalyzer-web) — ブラウザで入力確認。No download required; not for polling-rate or stick-curve measurements.
 
 ## ダウンロード / Download
 
@@ -38,7 +43,7 @@ Choose a portable ZIP or a Windows installer from the release assets. The execut
 
 **Simple Testing. Smart Analysis.**
 
-PadAnalyzer is a free Windows controller testing application. It brings live inputs, PC-observed polling-rate measurements, stick curves, rim and stability measurements, buttons and triggers, Insights, history, comparison and image/data exports into one offline application.
+PadAnalyzer is a free gamepad tester and controller input analysis tool for Windows. It brings live inputs, PC-observed polling-rate measurements, stick curves, rim and stability measurements, buttons and triggers, Insights, history, comparison and image/data exports into one offline application.
 
 Extract the portable ZIP and run PadAnalyzer.exe, or install for the current Windows user. Start with Input monitor, then choose Polling rate or Curve test. Selecting a model is optional.
 
